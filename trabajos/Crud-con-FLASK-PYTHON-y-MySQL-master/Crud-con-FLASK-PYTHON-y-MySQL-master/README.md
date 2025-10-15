@@ -4,8 +4,7 @@ Este proyecto es un ejemplo de un CRUD (Crear, Leer, Actualizar, Eliminar) desar
 
 
 ## Resultado final 🚀
-
-![](https://raw.githubusercontent.com/urian121/imagenes-proyectos-github/master/crud-pytho-con-flask.png)
+<img width="986" height="678" alt="image" src="https://github.com/user-attachments/assets/6f133737-e502-40dd-82b7-26e2452641dd" />
 
 
 ## Requisitos previos
