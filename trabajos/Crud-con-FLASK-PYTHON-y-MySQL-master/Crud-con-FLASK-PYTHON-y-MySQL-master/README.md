@@ -12,7 +12,7 @@ Este proyecto es un ejemplo de un CRUD (Crear, Leer, Actualizar, Eliminar) desar
 Antes de comenzar, asegúrate de tener instalado lo siguiente en tu sistema:
 
 - Python 3.6 o superior
-- MySQL
+- SQLite
 - Virtualenv o una herramienta similar para entornos virtuales
 
 ---
@@ -53,7 +53,7 @@ Una vez dentro del entorno virtual, instala Flask con el siguiente comando:
 pip install flask
 ```
 
-### Paso 4: Instalar el conector MySQL para Python
+### Paso 4: Instalar el conector sqlite para Python
 
 Instala el controlador oficial de MySQL para Python ejecutando:
 
