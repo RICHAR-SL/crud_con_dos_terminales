@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="content">
+    <h2>Welcome to Microblog</h2>
+    <p>Hello, {{ current_user.name }}!</p>
+    
+    <h3>Recent Messages</h3>
+    {% if messages %}
+        <div class="messages-list">
+            {% for message in messages %}
+                <div class="message-card">
+                    <p class="message-author">
+                        <a href="{{ url_for('main.profile', user_id=message.user.id) }}">
+                            {{ message.user.name }}
+                        </a>
+                    </p>
+                    <p class="message-text">{{ message.text }}</p>
+                    <p class="message-time">{{ message.timestamp.strftime('%Y-%m-%d %H:%M') }}</p>
+                    <a href="{{ url_for('main.message', message_id=message.id) }}">View details</a>
+                </div>
+            {% endfor %}
+        </div>
+
+    {% else %}
+        <p>No messages yet.</p>
+    {% endif %}
+</div>
+
+<!-- 🔗 Enlace directo al otro proyecto -->
+<a href="http://localhost:8000/">Ir al CRUD</a>
+{% endblock %}
